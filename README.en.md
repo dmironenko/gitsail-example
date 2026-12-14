@@ -66,6 +66,8 @@ git merge dev
 
 Local mode reads commits without pushing. Remote mode requires a push. Config-only changes are deployed too. Revert the commit to roll back. Change `build.tag` to build another source revision; matching build inputs reuse an image.
 
+[See how to roll back a deployment with Nginx.](https://cc.vixar.cc/9V0Wr)
+
 ## Add an environment
 
 Create a branch and map it in the external host config:
